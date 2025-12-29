@@ -1,0 +1,255 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Velvet Matte Lipstick - Ruby Red",
+      "category": "Lipstick",
+      "price": 24.99,
+      "description": "Long-lasting matte lipstick with intense color payoff. Enriched with vitamin E for smooth application.",
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400",
+      "inStock": true,
+      "rating": 4.8,
+      "reviews": 234
+    },
+    {
+      "id": 2,
+      "name": "Glow Foundation - Medium Beige",
+      "category": "Foundation",
+      "price": 32.99,
+      "description": "Lightweight, buildable coverage with a natural finish. SPF 15 protection included.",
+      "image": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400",
+      "inStock": true,
+      "rating": 4.6,
+      "reviews": 189
+    },
+    {
+      "id": 3,
+      "name": "Eyeshadow Palette - Sunset Dreams",
+      "category": "Eyeshadow",
+      "price": 45.99,
+      "description": "12 highly pigmented shades with matte and shimmer finishes. Perfect for day to night looks.",
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400",
+      "inStock": true,
+      "rating": 4.9,
+      "reviews": 312
+    },
+    {
+      "id": 4,
+      "name": "Mascara - Volume Boost",
+      "category": "Mascara",
+      "price": 18.99,
+      "description": "Volumizing mascara that lengthens and curls lashes. Waterproof formula available.",
+      "image": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400",
+      "inStock": true,
+      "rating": 4.7,
+      "reviews": 456
+    },
+    {
+      "id": 5,
+      "name": "Blush - Peach Glow",
+      "category": "Blush",
+      "price": 22.99,
+      "description": "Natural-looking blush with a subtle shimmer. Buildable color for a perfect flush.",
+      "image": "https://images.unsplash.com/photo-1598440947610-2c7ba0f6a0bc?w=400",
+      "inStock": true,
+      "rating": 4.5,
+      "reviews": 178
+    },
+    {
+      "id": 6,
+      "name": "Highlighter - Golden Hour",
+      "category": "Highlighter",
+      "price": 26.99,
+      "description": "Luminous highlighter that gives a natural glow. Works on all skin tones.",
+      "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400",
+      "inStock": true,
+      "rating": 4.8,
+      "reviews": 267
+    },
+    {
+      "id": 7,
+      "name": "Concealer - Full Coverage",
+      "category": "Concealer",
+      "price": 20.99,
+      "description": "Full coverage concealer that hides imperfections. Crease-resistant formula.",
+      "image": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400",
+      "inStock": true,
+      "rating": 4.6,
+      "reviews": 203
+    },
+    {
+      "id": 8,
+      "name": "Setting Spray - Dewy Finish",
+      "category": "Setting Spray",
+      "price": 28.99,
+      "description": "Long-lasting setting spray that keeps makeup in place all day. Hydrating formula.",
+      "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400",
+      "inStock": true,
+      "rating": 4.7,
+      "reviews": 145
+    },
+    {
+      "id": 9,
+      "name": "Eyebrow Pencil - Natural Brown",
+      "category": "Eyebrow",
+      "price": 16.99,
+      "description": "Precision eyebrow pencil for natural-looking brows. Waterproof and long-lasting.",
+      "image": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400",
+      "inStock": true,
+      "rating": 4.4,
+      "reviews": 198
+    },
+    {
+      "id": 10,
+      "name": "Eyeliner - Liquid Black",
+      "category": "Eyeliner",
+      "price": 19.99,
+      "description": "Precision liquid eyeliner with a fine tip. Smudge-proof and long-wearing.",
+      "image": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400",
+      "inStock": true,
+      "rating": 4.8,
+      "reviews": 289
+    },
+    {
+      "id": 11,
+      "name": "Lip Gloss - Clear Shine",
+      "category": "Lip Gloss",
+      "price": 15.99,
+      "description": "Non-sticky lip gloss with a high-shine finish. Plumping effect included.",
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400",
+      "inStock": true,
+      "rating": 4.3,
+      "reviews": 167
+    },
+    {
+      "id": 12,
+      "name": "Bronzer - Sun-Kissed",
+      "category": "Bronzer",
+      "price": 25.99,
+      "description": "Matte bronzer for a natural sun-kissed glow. Blends seamlessly.",
+      "image": "https://images.unsplash.com/photo-1598440947610-2c7ba0f6a0bc?w=400",
+      "inStock": true,
+      "rating": 4.6,
+      "reviews": 221
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "id": 1767011727624,
+      "items": [
+        {
+          "id": 1767011725286,
+          "productId": 8,
+          "quantity": 1,
+          "product": {
+            "id": 8,
+            "name": "Setting Spray - Dewy Finish",
+            "category": "Setting Spray",
+            "price": 28.99,
+            "description": "Long-lasting setting spray that keeps makeup in place all day. Hydrating formula.",
+            "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400",
+            "inStock": true,
+            "rating": 4.7,
+            "reviews": 145
+          }
+        }
+      ],
+      "total": 28.99,
+      "customerInfo": {
+        "name": "Customer",
+        "email": "customer@example.com"
+      },
+      "date": "2025-12-29T12:35:27.624Z",
+      "status": "pending"
+    },
+    {
+      "id": 1767011871692,
+      "items": [
+        {
+          "id": 1767011869930,
+          "productId": 3,
+          "quantity": 1,
+          "product": {
+            "id": 3,
+            "name": "Eyeshadow Palette - Sunset Dreams",
+            "category": "Eyeshadow",
+            "price": 45.99,
+            "description": "12 highly pigmented shades with matte and shimmer finishes. Perfect for day to night looks.",
+            "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400",
+            "inStock": true,
+            "rating": 4.9,
+            "reviews": 312
+          }
+        }
+      ],
+      "total": 45.99,
+      "customerInfo": {
+        "name": "Customer",
+        "email": "customer@example.com"
+      },
+      "date": "2025-12-29T12:37:51.692Z",
+      "status": "pending"
+    },
+    {
+      "id": 1767012046608,
+      "items": [
+        {
+          "id": 1767012033115,
+          "productId": 3,
+          "quantity": 3,
+          "product": {
+            "id": 3,
+            "name": "Eyeshadow Palette - Sunset Dreams",
+            "category": "Eyeshadow",
+            "price": 45.99,
+            "description": "12 highly pigmented shades with matte and shimmer finishes. Perfect for day to night looks.",
+            "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400",
+            "inStock": true,
+            "rating": 4.9,
+            "reviews": 312
+          }
+        },
+        {
+          "id": 1767012037097,
+          "productId": 2,
+          "quantity": 1,
+          "product": {
+            "id": 2,
+            "name": "Glow Foundation - Medium Beige",
+            "category": "Foundation",
+            "price": 32.99,
+            "description": "Lightweight, buildable coverage with a natural finish. SPF 15 protection included.",
+            "image": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400",
+            "inStock": true,
+            "rating": 4.6,
+            "reviews": 189
+          }
+        },
+        {
+          "id": 1767012043045,
+          "productId": 1,
+          "quantity": 1,
+          "product": {
+            "id": 1,
+            "name": "Velvet Matte Lipstick - Ruby Red",
+            "category": "Lipstick",
+            "price": 24.99,
+            "description": "Long-lasting matte lipstick with intense color payoff. Enriched with vitamin E for smooth application.",
+            "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400",
+            "inStock": true,
+            "rating": 4.8,
+            "reviews": 234
+          }
+        }
+      ],
+      "total": 195.95000000000002,
+      "customerInfo": {
+        "name": "Customer",
+        "email": "customer@example.com"
+      },
+      "date": "2025-12-29T12:40:46.608Z",
+      "status": "pending"
+    }
+  ]
+}

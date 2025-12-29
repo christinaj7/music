@@ -1,0 +1,262 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mountain-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, #0a0e27 0%, #1a1f3a 50%, #2d1b3d 100%);
+  z-index: 1;
+}
+
+.stars-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(2px 2px at 20% 30%, white, transparent),
+    radial-gradient(2px 2px at 60% 70%, white, transparent),
+    radial-gradient(1px 1px at 50% 50%, white, transparent),
+    radial-gradient(1px 1px at 80% 10%, white, transparent),
+    radial-gradient(2px 2px at 90% 60%, white, transparent),
+    radial-gradient(1px 1px at 33% 80%, white, transparent),
+    radial-gradient(1px 1px at 15% 50%, white, transparent),
+    radial-gradient(2px 2px at 75% 30%, white, transparent),
+    radial-gradient(1px 1px at 45% 20%, white, transparent),
+    radial-gradient(1px 1px at 25% 60%, white, transparent);
+  background-size: 200% 200%;
+  opacity: 0.8;
+  animation: twinkle 8s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.mountains-layer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  overflow: hidden;
+}
+
+.mountain {
+  position: absolute;
+  bottom: 0;
+  border-radius: 0;
+}
+
+.mountain-1 {
+  width: 40%;
+  height: 100%;
+  left: -5%;
+  background: linear-gradient(
+    to top,
+    #1e293b 0%,
+    #334155 20%,
+    #7c3aed 40%,
+    #a855f7 60%,
+    #ec4899 80%,
+    #f472b6 100%
+  );
+  clip-path: polygon(0% 100%, 15% 60%, 30% 70%, 45% 50%, 60% 65%, 75% 45%, 90% 55%, 100% 40%, 100% 100%);
+  opacity: 0.9;
+  filter: blur(0.5px);
+}
+
+.mountain-2 {
+  width: 50%;
+  height: 85%;
+  left: 20%;
+  background: linear-gradient(
+    to top,
+    #0f172a 0%,
+    #1e293b 15%,
+    #4c1d95 30%,
+    #7c3aed 50%,
+    #a855f7 70%,
+    #ec4899 90%,
+    #f472b6 100%
+  );
+  clip-path: polygon(0% 100%, 10% 70%, 25% 55%, 40% 65%, 55% 45%, 70% 50%, 85% 35%, 100% 40%, 100% 100%);
+  opacity: 0.95;
+  z-index: 2;
+}
+
+.mountain-3 {
+  width: 45%;
+  height: 70%;
+  right: 10%;
+  background: linear-gradient(
+    to top,
+    #1e293b 0%,
+    #334155 20%,
+    #3b82f6 40%,
+    #6366f1 60%,
+    #8b5cf6 80%,
+    #a855f7 100%
+  );
+  clip-path: polygon(0% 100%, 20% 50%, 35% 60%, 50% 45%, 65% 50%, 80% 40%, 100% 45%, 100% 100%);
+  opacity: 0.85;
+  z-index: 1;
+}
+
+.mountain-4 {
+  width: 35%;
+  height: 55%;
+  right: -5%;
+  background: linear-gradient(
+    to top,
+    #0f172a 0%,
+    #1e293b 25%,
+    #3b82f6 50%,
+    #06b6d4 75%,
+    #22d3ee 100%
+  );
+  clip-path: polygon(0% 100%, 15% 60%, 30% 50%, 50% 55%, 70% 45%, 85% 50%, 100% 40%, 100% 100%);
+  opacity: 0.8;
+  filter: blur(1px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 4rem;
+  text-align: center;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-headline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.headline-top {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  opacity: 0.9;
+}
+
+.headline-main {
+  font-size: 8rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  text-shadow: 0 0 40px rgba(255, 255, 255, 0.3);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.cta-button {
+  padding: 1rem 2.5rem;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: white;
+  transition: left 0.3s ease;
+  z-index: -1;
+}
+
+.cta-button:hover {
+  color: #0a0e27;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+}
+
+.cta-button:hover::before {
+  left: 0;
+}
+
+@media (max-width: 968px) {
+  .headline-main {
+    font-size: 5rem;
+  }
+
+  .headline-top {
+    font-size: 1.25rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 0 2rem;
+  }
+
+  .headline-main {
+    font-size: 3.5rem;
+  }
+
+  .headline-top {
+    font-size: 1rem;
+    letter-spacing: 0.2em;
+  }
+
+  .mountain-1,
+  .mountain-2,
+  .mountain-3,
+  .mountain-4 {
+    height: 50%;
+  }
+}
